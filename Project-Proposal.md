@@ -211,7 +211,8 @@ Then: The user can initiate interactions such as sending friend requests or unfr
  
 
  
-
+## Architecture Block Diagram
+![](https://github.com/alborzk/neighbourhood/blob/main/Neighbourhood%20Architecture%20Diagram.png)
  
 
  
