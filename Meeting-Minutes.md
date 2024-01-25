@@ -30,3 +30,9 @@
 * Discussed:
   * Proposal document/slide creation
   * Further feature and user stories refinement
+
+### January 25 at 1:30pm (Team Meeting)
+* Length: 2 hours
+* Discussed:
+  * Proposal presentation practice
+  * Further proposal slides/document refinement
