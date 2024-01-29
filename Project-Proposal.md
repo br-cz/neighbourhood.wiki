@@ -208,7 +208,39 @@ When: The user uses the search function, entering keywords, names, or interests.
 Then: The search results display members of their community matching the search criteria. 
 Then: Each result includes the member's profile picture and their name. 
 Then: The user can initiate interactions such as sending friend requests or unfriending existing friends. 
+
+**Feature: Manage Your Account**
+User Story: As a new user, I want to create an account so that I can personalize my experience and access my community from anywhere 
+Given: The user is not logged in to the Neighbourhood platform and sees the log in page 
+When: The user clicks “Create an Account” 
+Then: The user will input their personal information such as name, email address, phone number, postal code, city, etc. 
+Then: The user will navigate to the next page where they will need to verify their email address through a code sent 
+Then: The user will enter the correct code sent to their email and navigate to the next page 
+Then: The user will select which community(ies) they would like to join based on their postal code which will suggest them nearby communities 
+Then: The user will confirm their communities 
+Then: The user will be logged in to the Neighbourhood platform as the newly created user 
  
+ 
+User Story: As a registered user, I want to log in so that I can access my profile and communities across devices 
+Given: The user has a valid account with Neighbourhood and has not logged in and sees the log in page 
+When: The user clicks “Log in” 
+Then: The user will enter their valid account information (email and password) 
+Then: The user will click “Log in” 
+Then: The user will be presented to enter the authentication code that is sent to their email if successful, if not, a popup will ask them to try logging in again because credentials are not correct or there was an unexpected error 
+Then: The user will enter the correct code sent to their email and click “Confirm” 
+Then: The user will be logged into the Neighbourhood platform 
+ 
+User Story: As a registered user, I want my account to be secure so that others don't steal my information or identity 
+Given: The user has a valid account with Neighbourhood and has not logged in 
+When: The user is not active 
+Then: The user’s account will not be able to be logged in from another device without the user’s permission 
+ 
+User Story: As a registered user, I want to be able to edit my login details so that I can still access my account if my information changes 
+Given: The user is logged into the Neighbourhood platform 
+When: The user clicks their profile settings button 
+Then: The user can navigate to the section where they can edit their account settings such as email address, phone number, name, etc. 
+Then: The user will make a change to one or more of these settings and click “Save” 
+Then: A popup will show whether the account settings are saved or not depending on if the changes were successful, and if successful, the user’s account settings will change to reflect the user’s edits.  
 
  
 ## Architecture Block Diagram
