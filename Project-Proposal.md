@@ -220,7 +220,7 @@ Given: There is someone else in my community and I can their name on a list of p
 When: The user clicks on their name in the list of people.  
 Then: The user can see a modal or something similar showing their basic information.  
 
-**Customize Your Public Presence**  
+**Feature: Customize Your Public Presence**  
 
 User Story: As a user, I want to set up a public profile so that others can see if they want to connect with me.    
 Given: The user can see the list of people in my community and they aren't friends.  
