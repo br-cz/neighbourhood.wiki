@@ -36,3 +36,17 @@
 * Discussed:
   * Proposal presentation practice
   * Further proposal slides/document refinement
+
+### January 28 at 1:30pm (Team Meeting)
+* Length: 1 hour and 30 minutes
+* Discussed:
+  * Further proposal slides/document refinement
+  * Created issues and assigned them accordingly 
+  * Finished proposal in wiki
+
+### January 30 at 1:30pm (Team Meeting)
+* Length: 1 hour
+* Discussed:
+  * Finished proposal slides
+  * Tweaked issues created
+  * Finished presentation practice
