@@ -74,19 +74,33 @@ Meeting minutes: attendees, time, duration, location, action items, topics discu
    * Database schema push unto AWS Amplify/App Sync - With the help of the team, Bricz was assigned to create and push the database schema, initializing the cloud database and all related functions, queries and mutations.
    * Application setup - Alborz delved into the cmd setup for aws amplify, showing how to utilize the innate pushing and pulling of code.
 
-### February 4 Meeting
+### February 8 Meeting
+* Attendees: Bricz, Gurman, Kiarash
+* Time: 3:30pm
+* Location: Zoom Meeting
+* Topics Discussed:
+   * Sprint 2 Criteria - Clarified 50% requirement. Walked through rubric. Told everything looks good so long as we follow rubric.
+* Action Items:
+   * Rubric walkthrough - Ensure rubric is followed as stated.  
+
+### February 9 Meeting
 * Attendees: Alborz, Bricz, Demessie, Gurman, Safran
-* Time: 7pm
+* Time: 3pm
 * Location: Discord Meeting
 * Topics Discussed:
-   * Database schema - The group decided on how to represent each object used within the app. Relationships and how they are managed were also discussed. 
-   * Application setup - The group delved a little bit into how to use the AWS platform and its setup.
+   * Sprint timeline - The group decided on how to approach the coming sprint and when things should be finished. Thus a timeline was created, starting with application setup, then user log-in, then various user stories, and then testing.
+   * Application setup - Discussed and clarified any questions regarding implementation and tech stack.
 * Action Items:
-   * Database schema push unto AWS Amplify/App Sync - With the help of the team, Bricz was assigned to create and push the database schema, initializing the cloud database and all related functions, queries and mutations.
-   * Application setup - Alborz delved into the cmd setup for aws amplify, showing how to utilize the innate pushing and pulling of code.
+   * Project work - Everyone was assigned tickets and told to start working on them.  
 
-Waddup fellas TA Meeting 3:30 - 4pm tomorrow! If you aren't able to make it no worries!
-Feb 9 Meeting 3pm - Discuss timeline + specific application user stories implementation
-Discord
-Sunday Feb 25 2pm - Review sprint 2 implementations + testing phase 
-T
+### February 25 Meeting
+* Attendees: Alborz, Bricz, Demessie, Gurman, Safran
+* Time: 2pm
+* Location: Discord Meeting
+* Topics Discussed:
+   * Sprint review - The group reviewed on what's been done.
+   * Testing plan - The group discussed how to approach testing and who will do what.
+   * Remaining items discussion - The group discussed on what else needs to be finished.
+* Action Items:
+   * Remaining items - Bricz was assigned to work on the CI pipeline, sequence diagram and the remaining project management bits for the sprint.
+   * Testing - Alborz, Demessie, Gurman, and Safran were assigned to finish the testing and testing doc.
