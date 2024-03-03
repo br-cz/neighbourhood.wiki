@@ -104,3 +104,16 @@ Meeting minutes: attendees, time, duration, location, action items, topics discu
 * Action Items:
    * Remaining items - Bricz was assigned to work on the CI pipeline, sequence diagram and the remaining project management bits for the sprint.
    * Testing - Alborz, Demessie, Gurman, and Safran were assigned to finish the testing and testing doc.
+
+##Sprint 3  
+
+### March 1 Meeting
+* Attendees: Alborz, Bricz, Demessie, Gurman, Safran
+* Time: 4pm
+* Location: Discord Meeting
+* Topics Discussed:
+   * Sprint 3 timeline and assignment - The group reviewed what needs to be done and assigned who will work on it.
+   * Tech Seminar ideation - Ideated what to present and who will present and how this affects our timeline. The group is thinking of a Mantine presentation. 
+* Action Items:
+   * Remaining items - Bricz was assigned to work on the CI pipeline, sequence diagram and the remaining project management bits for the sprint.
+   * Testing - Alborz, Demessie, Gurman, and Safran were assigned to finish the testing and testing doc.
