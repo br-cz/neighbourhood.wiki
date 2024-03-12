@@ -116,3 +116,23 @@ Meeting minutes: attendees, time, duration, location, action items, topics discu
    * Tech Seminar ideation - Ideated what to present and who will present and how this affects our timeline. The group is thinking of a Mantine presentation. 
 * Action Items:
    * Remaining items - Everyone was assigned their own tickets and work on them within the timeline.
+
+### March 4 Meeting
+* Attendees: Alborz, Bricz, Kiarash
+* Time: 9:30am
+* Location: Zoom Meeting
+* Topics Discussed:
+   * Sprint 2 assessment 
+   * Application Demo and Tests/Documents review
+* Action Items:
+   * N/A
+
+### March 10 Meeting
+* Attendees: Alborz, Bricz, Demessie, Gurman
+* Time: 4pm
+* Location: Discord Meeting
+* Topics Discussed:
+   * Sprint 3 Testing and Timeline - Discussed how test implementations will be assigned and what still needs to get done.
+* Action Items:
+   * Testing - Albert & Safran will do unit tests, Bricz & German will do integration tests and whoever has time can do acceptance testing.
+   * Missing Features - Everyone who has unfinished features will finish them as soon as possible and get to testing.
