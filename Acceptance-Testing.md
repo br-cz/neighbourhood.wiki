@@ -1,36 +1,37 @@
 ## Post Creation:
-As a user, I want to be able to share my thoughts with my community.   
-o    Given that I am logged into my account. 
-o    And I am on the home page. 
-o    When I click the “New Post” button at the top of the page. 
-o    Then I should see a drawer pop up on the side. 
-o    And an input for what thoughts I want to share. 
-o    When I type something out. 
-o    And click “create post”.   
-o    Then I should receive a confirmation dialog that my post was created. 
-o    And see my post visible on the home page. 
+As a user, I want to be able to share my thoughts with my community
+o    Given that I am logged into my account
+o    And I am on the home page
+o    When I click the “New Post” button at the top of the page
+o    Then I should see a drawer pop up on the side
+o    And an input for what thoughts I want to share
+o    When I type something out
+o    And click “create post”
+o    Then I should receive a confirmation dialog that my post was created
+o    And see my post visible on the home page
 
-As a user, I want to be able to announce my events to my community.  
-o    Given that I am logged into my account. 
-o    And I am on the events page. 
-o    When I click the “New Event” button at the top of the page. 
-o    Then I should see a drawer pop up on the side. 
-o    And inputs for what event I want to announce. 
-o    When I fill in these details, like event name, description, time, location, etc.  
-o    And click “create event”. 
-o    Then I should receive a confirmation dialog that my event was created. 
-o    And see my event visible on the events page     
-As a user, I want to be able to sell items within my community.    
-o    Given that I am logged into my account. 
-o    And I am on the marketplace page. 
-o    When I click the “New Listing” button at the top of the page. 
-o    Then I should see a drawer pop up on the side. 
-o    And inputs for what item I want to place for sale. 
-o    When I fill in these details, like item name, price, my contact, etc.    
-o    And click “create listing”.   
-o    Then I should receive a confirmation dialog that my listing was created. 
-o    And see my item  for sale on the marketplace page.  
-As a user, I want to be able to determine who sees my post. 
+As a user, I want to be able to announce my events to my community
+o    Given that I am logged into my account
+o    And I am on the events page
+o    When I click the “New Event” button at the top of the page
+o    Then I should see a drawer pop up on the side
+o    And inputs for what event I want to announce
+o    When I fill in these details, like event name, description, time, location, etc.
+o    And click “create event”
+o    Then I should receive a confirmation dialog that my event was created
+o    And see my event visible on the events page
+
+As a user, I want to be able to sell items within my community   
+o    Given that I am logged into my account
+o    And I am on the marketplace page
+o    When I click the “New Listing” button at the top of the page
+o    Then I should see a drawer pop up on the side
+o    And inputs for what item I want to place for sale
+o    When I fill in these details, like item name, price, my contact, etc
+o    And click “create listing”
+o    Then I should receive a confirmation dialog that my listing was created
+o    And see my item  for sale on the marketplace page
+As a user, I want to be able to determine who sees my post
 o    Given that I am logged into my account
 o    And I am in the process of creating an event, post, or marketplace listing
 o    Then I should see an option to select the visibility
@@ -39,13 +40,13 @@ o    And click the submit button
 o    Then the posts displayed should only be visible to friends I have made
 
 ## Post Interaction:
-As a user, I want to be able to show my support to posts. 
+As a user, I want to be able to show my support to posts
 o    Given that I am logged into my account
 o    And I am on the home page
 o    And there are posts available for me to see
 o    When I click the “Like”  button on a post
 o    Then the post should be displayed as a post that I have liked
-As a user, I want to be able to engage with posts. 
+As a user, I want to be able to engage with posts
 o    Given that I am logged into my account
 o    And I am on the home page
 o    And there are posts available for me to see
@@ -54,7 +55,7 @@ o    Then I should be prompted with the option to type a comment
 o    When I type a comment out
 o    And press the “submit” arrow button
 o    Then I should see my comment displayed as part of the post
-As a user, I want to be able to see posts from my community.
+As a user, I want to be able to see posts from my community
 o    Given that I am logged into my account
 o    When I go the home page, marketplace page, or events page
 o    And there are posts available that have been made
