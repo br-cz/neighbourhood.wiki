@@ -1,34 +1,35 @@
 ## Post Creation:
-As a user, I want to be able to share my thoughts with my community. 
-o    Given that I am logged into my account
-o    And I am on the home page
-o    When I click the “New Post” button at the top of the page
-o    Then I should see a drawer pop up on the side
-o    And an input for what thoughts I want to share
-o    When I type something out
-o    And click “create post”
-o    Then I should receive a confirmation dialog that my post was created
-o    And see my post visible on the home page
-As a user, I want to be able to announce my events to my community.
-o    Given that I am logged into my account
-o    And I am on the events page
-o    When I click the “New Event” button at the top of the page
-o    Then I should see a drawer pop up on the side
-o    And inputs for what event I want to announce
-o    When I fill in these details, like event name, description, time, location, etc.
-o    And click “create event”
-o    Then I should receive a confirmation dialog that my event was created
-o    And see my event visible on the events page 
-As a user, I want to be able to sell items within my community.
-o    Given that I am logged into my account
-o    And I am on the marketplace page
-o    When I click the “New Listing” button at the top of the page
-o    Then I should see a drawer pop up on the side
-o    And inputs for what item I want to place for sale
-o    When I fill in these details, like item name, price, my contact, etc.
-o    And click “create listing”
-o    Then I should receive a confirmation dialog that my listing was created
-o    And see my item  for sale on the marketplace page 
+As a user, I want to be able to share my thoughts with my community.   
+o    Given that I am logged into my account. 
+o    And I am on the home page. 
+o    When I click the “New Post” button at the top of the page. 
+o    Then I should see a drawer pop up on the side. 
+o    And an input for what thoughts I want to share. 
+o    When I type something out. 
+o    And click “create post”.   
+o    Then I should receive a confirmation dialog that my post was created. 
+o    And see my post visible on the home page. 
+
+As a user, I want to be able to announce my events to my community.  
+o    Given that I am logged into my account. 
+o    And I am on the events page. 
+o    When I click the “New Event” button at the top of the page. 
+o    Then I should see a drawer pop up on the side. 
+o    And inputs for what event I want to announce. 
+o    When I fill in these details, like event name, description, time, location, etc.  
+o    And click “create event”. 
+o    Then I should receive a confirmation dialog that my event was created. 
+o    And see my event visible on the events page     
+As a user, I want to be able to sell items within my community.    
+o    Given that I am logged into my account. 
+o    And I am on the marketplace page. 
+o    When I click the “New Listing” button at the top of the page. 
+o    Then I should see a drawer pop up on the side. 
+o    And inputs for what item I want to place for sale. 
+o    When I fill in these details, like item name, price, my contact, etc.    
+o    And click “create listing”.   
+o    Then I should receive a confirmation dialog that my listing was created. 
+o    And see my item  for sale on the marketplace page.  
 As a user, I want to be able to determine who sees my post. 
 o    Given that I am logged into my account
 o    And I am in the process of creating an event, post, or marketplace listing
