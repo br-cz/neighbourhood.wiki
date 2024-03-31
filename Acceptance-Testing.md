@@ -30,7 +30,8 @@ o    And inputs for what item I want to place for sale
 o    When I fill in these details, like item name, price, my contact, etc
 o    And click “create listing”
 o    Then I should receive a confirmation dialog that my listing was created
-o    And see my item  for sale on the marketplace page
+o    And see my item  for sale on the marketplace page  
+
 As a user, I want to be able to determine who sees my post
 o    Given that I am logged into my account
 o    And I am in the process of creating an event, post, or marketplace listing
@@ -45,7 +46,8 @@ o    Given that I am logged into my account
 o    And I am on the home page
 o    And there are posts available for me to see
 o    When I click the “Like”  button on a post
-o    Then the post should be displayed as a post that I have liked
+o    Then the post should be displayed as a post that I have liked  
+
 As a user, I want to be able to engage with posts
 o    Given that I am logged into my account
 o    And I am on the home page
