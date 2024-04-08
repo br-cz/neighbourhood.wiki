@@ -136,3 +136,44 @@ Meeting minutes: attendees, time, duration, location, action items, topics discu
 * Action Items:
    * Testing - Albert & Safran will do unit tests, Bricz & German will do integration tests and whoever has time can do acceptance testing.
    * Missing Features - Everyone who has unfinished features will finish them as soon as possible and get to testing.
+
+## Sprint 4  
+
+### March 13 Meeting
+* Attendees: Alborz, Bricz, Demessie, Gurman, Safran
+* Time: 4pm
+* Location: Zoom Meeting
+* Topics Discussed:
+   * Sprint 3 Demo - Showcased the work that was done for sprint 3.
+   * Sprint 4 Planning - Discussed the important details for the upcoming sprint.
+* Action Items:
+   * Sprint 3 Heroku Down - Fix bugged integration on Heroku's end.
+
+### March 17 Meeting
+* Attendees: Alborz, Bricz, Demessie, Gurman, Safran
+* Time: 5pm
+* Location: Discord Meeting
+* Topics Discussed:
+   * Sprint 4 Planning - Discussed the tickets needed for sprint 4.
+   * Sprint 4 Ticket Allocation - Divided the tickets for the upcoming sprint.
+* Action Items:
+   * Sprint 4 Issues - Everyone will finish their unfinished issues.
+
+### March 29 Meeting
+* Attendees: Alborz, Bricz, Demessie, Gurman, Safran
+* Time: 4pm
+* Location: Discord Meeting
+* Topics Discussed:
+   * Sprint 4 Review - Discussed the tickets still needed for sprint 4.
+* Action Items:
+   * Sprint 4 Issues - Remaining tickets should be finished by the weekend.
+
+### April 1 Meeting
+* Attendees: Alborz, Bricz, Demessie, Gurman, Safran
+* Time: 6pm
+* Location: Discord Meeting
+* Topics Discussed:
+   * Final Demo - Created the slides for the presentation and divided who will present which slide.
+* Action Items:
+   * Presentation Introduction Preparation - Everyone discussed what their high level overview contribution to the project.
+   * Presentation Demo Preparation - Alborz will prepare to demo the project.
