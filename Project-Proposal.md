@@ -280,7 +280,7 @@ Then: A popup will show whether the account settings are saved or not depending 
 
  
 ## Architecture Block Diagram
-![](https://github.com/alborzk/neighbourhood/blob/main/Neighbourhood%20Architecture%20Diagram.png)
+![](https://github.com/br-cz/neighbourhood/blob/main/public/img/Neighbourhood%20Architecture%20Diagram.png)
  
 
  
